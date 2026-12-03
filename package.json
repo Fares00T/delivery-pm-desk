@@ -1,0 +1,12 @@
+{
+  "name": "delivery-pm-desk",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.10.0",
+    "node-ical": "0.27.6"
+  }
+}
